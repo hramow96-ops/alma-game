@@ -1,2 +1,1 @@
 # alma-game
-Public
